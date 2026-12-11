@@ -2,7 +2,7 @@
 
 Visible, controllable **Phase Shift Oscillator** circuit for students to play with _(Made to learn KiCad)_.
 
-> ::NOTE::
+> [!NOTE]
 > Made for [JLCPCB](https://jlcpcb.com/).
 
 ## Features
@@ -13,6 +13,7 @@ Visible, controllable **Phase Shift Oscillator** circuit for students to play wi
 - Large Through-hole components that emulate breadboards _(Simple to solder)_
 - Function-Generator output connector _(for other projects)_
 - Speaker input connector
+- Manageable `16cm x 20cm` (`6.3" x 7.8"`) size
 - Test points
 
 ![SCREENSHOT OF SCHEMATIC]()

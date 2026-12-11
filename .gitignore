@@ -1,0 +1,25 @@
+# Hardware (KiCad)
+*.tmp
+*.bak
+*.kicad_prl
+*-backups/
+*-backups
+*.zip
+*-bak
+
+*-save
+_autosave-*
+*.lck
+\#auto_saved_files#
+.kiri
+
+fp-info-cache
+/fp-info-cache
+.history/
+
+/plots/
+/gerbers/
+/production/
+*.gbr
+*.drl
+*.pdf

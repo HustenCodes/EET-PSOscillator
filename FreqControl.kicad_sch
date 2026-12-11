@@ -1,0 +1,5776 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e8dd7fef-55c3-4ecc-98ec-d86f56242308")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Connector:Conn_01x02_Socket"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02_Socket"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch:SW_DIP_x08"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_DIP_x08"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "8x DIP Switch, Single Pole Single Throw (SPST) switch, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "dip switch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SW?DIP?x8*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_DIP_x08_0_0"
+				(circle
+					(center -2.032 10.16)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.032 7.62)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.032 5.08)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.032 2.54)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.032 -2.54)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.032 -5.08)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.032 -7.62)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 10.287) (xy 2.3622 11.3284)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 7.747) (xy 2.3622 8.7884)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 5.207) (xy 2.3622 6.2484)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 2.667) (xy 2.3622 3.7084)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 0.127) (xy 2.3622 1.1684)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -2.3876) (xy 2.3622 -1.3462)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -4.9276) (xy 2.3622 -3.8862)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -7.4676) (xy 2.3622 -6.4262)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 10.16)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 7.62)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 5.08)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -5.08)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -7.62)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_DIP_x08_0_1"
+				(rectangle
+					(start -3.81 12.7)
+					(end 3.81 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SW_DIP_x08_1_1"
+				(pin passive line
+					(at -7.62 10.16 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 7.62 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 5.08 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -5.08 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -7.62 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -7.62 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 5.08 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 7.62 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 10.16 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 127 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "01b17a9d-b3e8-425a-95fe-f6fa8bc8ca0c")
+	)
+	(junction
+		(at 137.16 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "03de2dd8-eef7-48cc-ae4a-028042b6c0f3")
+	)
+	(junction
+		(at 127 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0698c700-ece6-4d14-af41-b57c57dfa74f")
+	)
+	(junction
+		(at 189.23 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "09d11978-921a-4bf8-841a-5553f5c5f4bc")
+	)
+	(junction
+		(at 147.32 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0eb98851-e32c-48f7-972b-c7f1b9beabe3")
+	)
+	(junction
+		(at 147.32 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1a5004d4-d545-4ad3-94c4-0dc292b44f5d")
+	)
+	(junction
+		(at 139.7 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2360c637-8f7b-4ad1-980a-f1de45168dc5")
+	)
+	(junction
+		(at 127 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "258b8d19-52d1-4b0d-b5d6-312c16127e04")
+	)
+	(junction
+		(at 154.94 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "25a47075-8052-49e2-835b-193d86822c09")
+	)
+	(junction
+		(at 172.72 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "281a467b-2222-4101-b9dc-1cb7cb4fb53d")
+	)
+	(junction
+		(at 144.78 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2f44fbb2-b96c-4424-977a-dedf0fc4eec7")
+	)
+	(junction
+		(at 189.23 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3125f7c9-f9e0-4960-8d8d-6034b5b21640")
+	)
+	(junction
+		(at 154.94 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "331aefbc-1145-44a2-839e-c370088e34bc")
+	)
+	(junction
+		(at 154.94 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3679b37e-f518-4e6c-9a6d-5362bb50798a")
+	)
+	(junction
+		(at 127 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "395f11a5-c68d-4149-816b-ad68655f70b0")
+	)
+	(junction
+		(at 189.23 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c0015a7-b4a2-4468-9b62-ac38de4447f9")
+	)
+	(junction
+		(at 147.32 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4112cb06-eb6e-43e3-8aed-a29e53f75243")
+	)
+	(junction
+		(at 189.23 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "462faf26-84b4-4e1a-95f4-f0d061b26643")
+	)
+	(junction
+		(at 132.08 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4b7c816d-3301-4d87-988a-5c5f77c563a0")
+	)
+	(junction
+		(at 139.7 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6489ee34-8470-4e41-93d0-663dd301c3b9")
+	)
+	(junction
+		(at 189.23 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "67cadcb8-7e15-4c0a-9ccd-253f5fe28f42")
+	)
+	(junction
+		(at 127 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "735b3c98-a1d3-441c-8626-64d1b7ff6716")
+	)
+	(junction
+		(at 147.32 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "739a2192-ae63-4d96-b1e8-71a64492271a")
+	)
+	(junction
+		(at 127 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7572422b-1764-47b2-971f-e19fe0b5b471")
+	)
+	(junction
+		(at 154.94 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "797e3b39-e723-40b7-b3bf-e90431e1f6f5")
+	)
+	(junction
+		(at 154.94 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7bef3728-0659-4e51-ad24-b19e31a1af06")
+	)
+	(junction
+		(at 168.91 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d075945-e351-403a-a5d5-3477eaa7da2a")
+	)
+	(junction
+		(at 147.32 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d9321b2-dfe5-4465-afec-249d684e4d35")
+	)
+	(junction
+		(at 154.94 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8cf6a37a-8e3f-44bd-bd58-86c25c2c4d53")
+	)
+	(junction
+		(at 154.94 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "93ad1592-cf80-4ba2-b28a-aa9e286a0a0d")
+	)
+	(junction
+		(at 162.56 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "972f1d01-7b46-425d-b168-dc51fb874e1b")
+	)
+	(junction
+		(at 139.7 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f58145e-f909-4796-bae2-201aa68ab11e")
+	)
+	(junction
+		(at 147.32 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a365b7f2-f331-4457-907c-1189adb07242")
+	)
+	(junction
+		(at 162.56 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a75c8596-45bf-4c80-8c8a-b5e1a65cdb04")
+	)
+	(junction
+		(at 170.18 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa8fb9a1-2354-4047-9708-3d5fc6dc6f43")
+	)
+	(junction
+		(at 144.78 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "acc42bb9-8504-49df-a864-29b49fb4e1de")
+	)
+	(junction
+		(at 154.94 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b233c98d-b1f8-4343-8d6d-f4e04ea89b9d")
+	)
+	(junction
+		(at 171.45 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b474026d-4a0c-47dd-a74a-d08e679d9c84")
+	)
+	(junction
+		(at 132.08 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bca620e2-c923-484a-a3fb-c78abce9fbc1")
+	)
+	(junction
+		(at 139.7 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bf6a6362-6f94-44aa-b58d-2a928f192d0f")
+	)
+	(junction
+		(at 127 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c6f2a2a7-02a3-41d3-bb24-9017bd809d49")
+	)
+	(junction
+		(at 189.23 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ca7b9baf-2c38-4e2b-a42a-0b94a45c9dde")
+	)
+	(junction
+		(at 163.83 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cc608769-1f4a-48ad-a837-54bca62cbbae")
+	)
+	(junction
+		(at 189.23 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cf179514-e51d-4a27-81a5-17b158f1919a")
+	)
+	(junction
+		(at 152.4 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d4d5573e-cb8a-421a-ad89-659bd95f2594")
+	)
+	(junction
+		(at 162.56 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d7920d9f-a73d-41d6-82a3-e4e25123593b")
+	)
+	(junction
+		(at 154.94 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d8dc0ab6-eeaa-477a-a65f-7bd12966216f")
+	)
+	(junction
+		(at 162.56 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df237c57-0ebb-41af-b492-813adea45a12")
+	)
+	(junction
+		(at 162.56 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e2e28cb3-23ac-4bfb-a51d-1b317963ede6")
+	)
+	(junction
+		(at 139.7 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6d7182f-6ff0-49ac-a1c3-3146e1d1f82d")
+	)
+	(junction
+		(at 167.64 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ecd483ce-a0fd-45a7-8b7f-fa213a602e11")
+	)
+	(junction
+		(at 147.32 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee795f3d-9659-4b16-a7cf-490a77388484")
+	)
+	(junction
+		(at 154.94 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f4ff8f22-1140-482a-934d-d0b9fad22acd")
+	)
+	(wire
+		(pts
+			(xy 147.32 120.65) (xy 154.94 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0114d87f-b905-458e-80f3-229ad81e9755")
+	)
+	(wire
+		(pts
+			(xy 162.56 93.98) (xy 154.94 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0399dd64-15c7-4a65-acdd-24a228a6b460")
+	)
+	(wire
+		(pts
+			(xy 154.94 68.58) (xy 154.94 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06f6553f-b26e-4f40-ab11-4c87c7709341")
+	)
+	(wire
+		(pts
+			(xy 152.4 77.47) (xy 152.4 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "077b1a2d-3272-484e-b1e6-fc9761ed0ffd")
+	)
+	(wire
+		(pts
+			(xy 147.32 93.98) (xy 139.7 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e5e2373-e761-4367-ac65-7d667e7d5ec8")
+	)
+	(wire
+		(pts
+			(xy 132.08 105.41) (xy 132.08 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1220e8db-e8db-4187-ba1d-a6e60b7f5db8")
+	)
+	(wire
+		(pts
+			(xy 172.72 78.74) (xy 172.72 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12861412-76f5-4008-9b77-cd1c8320190b")
+	)
+	(wire
+		(pts
+			(xy 154.94 113.03) (xy 162.56 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1429f105-8692-4a1a-a022-be8cbf9c4bf0")
+	)
+	(wire
+		(pts
+			(xy 127 111.76) (xy 127 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15126088-abbb-4b29-8d9b-8e6762d36ee5")
+	)
+	(wire
+		(pts
+			(xy 162.56 96.52) (xy 162.56 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "159e76e0-f5a7-4a0e-9df7-5058ffdbf891")
+	)
+	(wire
+		(pts
+			(xy 127 93.98) (xy 127 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17619848-d471-4c46-ae9f-56bf0512ffca")
+	)
+	(wire
+		(pts
+			(xy 162.56 86.36) (xy 162.56 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1aa6d9f0-dfaf-43eb-af10-71ef3d6fdbde")
+	)
+	(wire
+		(pts
+			(xy 156.21 81.28) (xy 156.21 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b2694c4-3291-40a4-abc1-9eb4cb28ac4a")
+	)
+	(wire
+		(pts
+			(xy 147.32 86.36) (xy 154.94 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "222b0b34-a7ca-4e6e-9731-e831360e60b7")
+	)
+	(wire
+		(pts
+			(xy 137.16 78.74) (xy 137.16 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27cee8d2-2ba7-44f6-bf49-4fd68f38143d")
+	)
+	(wire
+		(pts
+			(xy 162.56 76.2) (xy 154.94 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2975b7a0-417b-43f1-8e76-0ff931aec804")
+	)
+	(wire
+		(pts
+			(xy 154.94 113.03) (xy 154.94 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29e03a71-907a-4fce-b201-34e5d916c546")
+	)
+	(wire
+		(pts
+			(xy 162.56 86.36) (xy 168.91 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d7085e5-3f57-4896-8a77-b29a269deefa")
+	)
+	(wire
+		(pts
+			(xy 189.23 73.66) (xy 189.23 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dc5721e-7d76-4d9d-a79e-eb0872ec6764")
+	)
+	(wire
+		(pts
+			(xy 139.7 87.63) (xy 139.7 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e1c3fab-c1ba-4979-8460-59ba4548945c")
+	)
+	(wire
+		(pts
+			(xy 162.56 95.25) (xy 154.94 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f7b28e3-8fda-48b8-a592-d9df37e3fd19")
+	)
+	(wire
+		(pts
+			(xy 162.56 76.2) (xy 162.56 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3212ef89-6321-4b62-8d37-15f077764e9b")
+	)
+	(wire
+		(pts
+			(xy 166.37 68.58) (xy 162.56 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "334de5db-e006-4780-a09c-c9523e1b4946")
+	)
+	(wire
+		(pts
+			(xy 147.32 102.87) (xy 147.32 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34aafc0b-a385-4e91-8c49-d118cf9ac91d")
+	)
+	(wire
+		(pts
+			(xy 162.56 104.14) (xy 154.94 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38ee882b-3435-4a3d-8fc3-aaa3e03bd5a8")
+	)
+	(wire
+		(pts
+			(xy 127 63.5) (xy 157.48 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38fc5a76-f5e6-4c10-aebf-96efe826d020")
+	)
+	(wire
+		(pts
+			(xy 189.23 78.74) (xy 189.23 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c6dc803-3332-4300-9220-7b51fcb62b3b")
+	)
+	(wire
+		(pts
+			(xy 167.64 81.28) (xy 162.56 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f0c7857-dcca-4378-850b-aa1a545f4cb3")
+	)
+	(wire
+		(pts
+			(xy 132.08 111.76) (xy 132.08 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40b45ea1-bfa1-4d2e-bfd9-d1d9c93ebc45")
+	)
+	(wire
+		(pts
+			(xy 171.45 106.68) (xy 171.45 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41304f81-a67f-409c-ab6b-b531137dfb78")
+	)
+	(wire
+		(pts
+			(xy 139.7 111.76) (xy 139.7 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43f5dde9-b2b3-437c-8c92-63bab377b0e0")
+	)
+	(wire
+		(pts
+			(xy 147.32 113.03) (xy 154.94 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44fb3c23-80c1-4633-a10e-74f95356babc")
+	)
+	(wire
+		(pts
+			(xy 173.99 73.66) (xy 170.18 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a507350-dd9c-4627-ab74-7874aab64233")
+	)
+	(wire
+		(pts
+			(xy 137.16 77.47) (xy 144.78 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50a02e05-2c21-43cd-88e2-1548fe87c973")
+	)
+	(wire
+		(pts
+			(xy 170.18 73.66) (xy 170.18 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50d06b0f-33e8-40ed-a590-dbb58fef2547")
+	)
+	(wire
+		(pts
+			(xy 173.99 121.92) (xy 162.56 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55d1f126-64ae-4537-a346-17ee8fa3f85e")
+	)
+	(wire
+		(pts
+			(xy 172.72 115.57) (xy 172.72 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58eaa05d-05e9-4d4b-bd9f-9c16402cd483")
+	)
+	(wire
+		(pts
+			(xy 162.56 104.14) (xy 162.56 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59d69b69-be1a-4e96-8d96-83ce6edda84e")
+	)
+	(wire
+		(pts
+			(xy 162.56 102.87) (xy 154.94 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5aaab290-62c2-4904-97a2-2b85d45fb043")
+	)
+	(wire
+		(pts
+			(xy 162.56 63.5) (xy 173.99 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d916cdb-222c-4e7f-ac02-ad323769d263")
+	)
+	(wire
+		(pts
+			(xy 127 76.2) (xy 154.94 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fd6e1f2-9e89-4857-b9e4-b853f5aa0a35")
+	)
+	(wire
+		(pts
+			(xy 162.56 68.58) (xy 154.94 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fd90108-1638-48af-96eb-29f910ff600f")
+	)
+	(wire
+		(pts
+			(xy 120.65 63.5) (xy 127 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61410c6c-2ba6-4179-8f7b-d4c403a16981")
+	)
+	(wire
+		(pts
+			(xy 162.56 111.76) (xy 154.94 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6503365e-a9db-44ef-ad85-f32e177caf4a")
+	)
+	(wire
+		(pts
+			(xy 139.7 119.38) (xy 139.7 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6558e669-cd95-4523-876b-25c0a446e641")
+	)
+	(wire
+		(pts
+			(xy 147.32 104.14) (xy 139.7 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6708971f-cdd4-4762-b387-24526c2ebb71")
+	)
+	(wire
+		(pts
+			(xy 168.91 71.12) (xy 168.91 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "679a29bb-e1eb-4dc2-b092-692c6d525d1f")
+	)
+	(wire
+		(pts
+			(xy 173.99 76.2) (xy 171.45 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a8b26d1-0606-4a2e-97ca-31d511a3b545")
+	)
+	(wire
+		(pts
+			(xy 189.23 66.04) (xy 189.23 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d403df4-1d54-4f1e-aacc-e247c41e1d2d")
+	)
+	(wire
+		(pts
+			(xy 147.32 119.38) (xy 147.32 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72eebf29-125e-4328-857d-921ba9d50f1f")
+	)
+	(wire
+		(pts
+			(xy 139.7 93.98) (xy 139.7 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7472dfc0-ba16-4d4e-9749-b1a0b2cc0964")
+	)
+	(wire
+		(pts
+			(xy 147.32 93.98) (xy 154.94 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75643024-0f9e-4b9f-8fd5-877c9cb7a27e")
+	)
+	(wire
+		(pts
+			(xy 147.32 105.41) (xy 147.32 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75a07348-5b51-4d5a-b91e-2429059ab4c5")
+	)
+	(wire
+		(pts
+			(xy 127 121.92) (xy 127 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76abfbeb-3afd-4e02-b24c-c2117896bb37")
+	)
+	(wire
+		(pts
+			(xy 127 63.5) (xy 127 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e21f6ca-a7d7-494d-8c06-994e701e6d9c")
+	)
+	(wire
+		(pts
+			(xy 132.08 119.38) (xy 132.08 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7edd1528-0659-4265-b96f-212493bd2792")
+	)
+	(wire
+		(pts
+			(xy 156.21 77.47) (xy 152.4 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f8e3fca-4ebd-4a9f-ad9a-6e701d7eb96f")
+	)
+	(wire
+		(pts
+			(xy 147.32 104.14) (xy 154.94 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fe8a69f-ac03-4a0b-a5f0-d5d07aeaffa7")
+	)
+	(wire
+		(pts
+			(xy 162.56 110.49) (xy 162.56 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "802e2a54-c2f8-485b-8d85-42dba0971cec")
+	)
+	(wire
+		(pts
+			(xy 189.23 63.5) (xy 196.85 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "827cafbf-5612-4a25-9106-98849e53bdbf")
+	)
+	(wire
+		(pts
+			(xy 162.56 101.6) (xy 162.56 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "828c172f-5079-4207-8e91-67fdcca58815")
+	)
+	(wire
+		(pts
+			(xy 127 76.2) (xy 127 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8db8a65c-1a5c-45c2-905a-bf3a813911b4")
+	)
+	(wire
+		(pts
+			(xy 154.94 86.36) (xy 162.56 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "903f772f-bbc2-4a79-b70a-d569c46c58d4")
+	)
+	(wire
+		(pts
+			(xy 137.16 85.09) (xy 152.4 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "906d6a2c-3a05-4e91-9d54-94072719061a")
+	)
+	(wire
+		(pts
+			(xy 162.56 68.58) (xy 162.56 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91f3513d-b78a-4996-9afd-1159afcd5cc7")
+	)
+	(wire
+		(pts
+			(xy 170.18 97.79) (xy 170.18 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92ca8c2d-f1ba-40a0-a0a0-69d1816e10b3")
+	)
+	(wire
+		(pts
+			(xy 144.78 85.09) (xy 144.78 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93cec581-dd7d-49e0-9125-eb28b17058d0")
+	)
+	(wire
+		(pts
+			(xy 139.7 113.03) (xy 147.32 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97d7685d-c93f-4046-bda8-7180a6e67a83")
+	)
+	(wire
+		(pts
+			(xy 171.45 104.14) (xy 162.56 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e72648c-fa06-475d-91ac-f090b8f9fc37")
+	)
+	(wire
+		(pts
+			(xy 162.56 113.03) (xy 162.56 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fd778e0-b63a-49b2-9e77-868d506d02a7")
+	)
+	(wire
+		(pts
+			(xy 162.56 120.65) (xy 162.56 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a140ea9c-cf83-440e-b984-eca4077a0c9b")
+	)
+	(wire
+		(pts
+			(xy 127 85.09) (xy 127 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a268c914-f295-486e-bae0-a570bede6aa5")
+	)
+	(wire
+		(pts
+			(xy 139.7 113.03) (xy 139.7 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4fc3e43-4777-4991-bf41-c3f3d2cbfcc2")
+	)
+	(wire
+		(pts
+			(xy 168.91 88.9) (xy 168.91 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6a3078c-ef70-4779-b041-15f0a63af97a")
+	)
+	(wire
+		(pts
+			(xy 154.94 120.65) (xy 162.56 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a96ddc93-c9f9-4839-93ce-22047444ab31")
+	)
+	(wire
+		(pts
+			(xy 139.7 120.65) (xy 147.32 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac542e71-a87f-4fc2-a1f1-60cacbcbc72d")
+	)
+	(wire
+		(pts
+			(xy 172.72 113.03) (xy 162.56 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac89d2a4-95fa-40ad-9397-8683c1745d97")
+	)
+	(wire
+		(pts
+			(xy 171.45 76.2) (xy 171.45 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad2583ef-a170-4c81-b3b3-00483f2ae07c")
+	)
+	(wire
+		(pts
+			(xy 147.32 95.25) (xy 147.32 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1a09fbb-7ab0-4312-9684-5c3bca8b34f9")
+	)
+	(wire
+		(pts
+			(xy 154.94 102.87) (xy 147.32 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1b250be-718a-4605-ac5d-ee8f600b79d4")
+	)
+	(wire
+		(pts
+			(xy 154.94 111.76) (xy 154.94 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b65b5e81-e1a7-4418-bbb3-4690f788dfac")
+	)
+	(wire
+		(pts
+			(xy 127 120.65) (xy 132.08 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b68cbe3a-6bed-4c8e-b44f-e48e1cb00891")
+	)
+	(wire
+		(pts
+			(xy 154.94 76.2) (xy 154.94 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b725e777-a765-43eb-808c-330f8f598dc5")
+	)
+	(wire
+		(pts
+			(xy 139.7 105.41) (xy 139.7 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b72a328e-f631-46fb-ab2b-f809d0724b1e")
+	)
+	(wire
+		(pts
+			(xy 152.4 83.82) (xy 152.4 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bad78223-fbd8-4e38-bbe5-c76909a44109")
+	)
+	(wire
+		(pts
+			(xy 147.32 86.36) (xy 147.32 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb974050-b026-4f8d-9e7f-2fd9f86f4eb6")
+	)
+	(wire
+		(pts
+			(xy 170.18 95.25) (xy 162.56 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0661a28-b889-4402-866d-ef971b77ea1d")
+	)
+	(wire
+		(pts
+			(xy 173.99 81.28) (xy 173.99 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0d2d2bb-f17c-4fa9-a440-96ac584a70fc")
+	)
+	(wire
+		(pts
+			(xy 127 121.92) (xy 160.02 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c14d6fe8-ba79-4094-9476-305b07b28560")
+	)
+	(wire
+		(pts
+			(xy 139.7 111.76) (xy 132.08 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c351e8f1-570b-41b8-bbbe-3ab465a430d2")
+	)
+	(wire
+		(pts
+			(xy 154.94 95.25) (xy 147.32 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3e3fc6e-0ec2-4863-95ed-a299d244fbec")
+	)
+	(wire
+		(pts
+			(xy 132.08 104.14) (xy 139.7 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4117509-cf5b-4ab9-97c6-ecdbb372b184")
+	)
+	(wire
+		(pts
+			(xy 144.78 78.74) (xy 144.78 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5609c21-0d8c-42b9-8706-325e412ece03")
+	)
+	(wire
+		(pts
+			(xy 154.94 92.71) (xy 154.94 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c75119b1-bfdc-4f61-9016-5f055896dd53")
+	)
+	(wire
+		(pts
+			(xy 127 102.87) (xy 147.32 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca2c1330-5dfa-44a1-bda6-7d5c44d3fae6")
+	)
+	(wire
+		(pts
+			(xy 132.08 113.03) (xy 139.7 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cde5d08c-bbb2-40c6-b3d5-240c22ccab73")
+	)
+	(wire
+		(pts
+			(xy 166.37 66.04) (xy 166.37 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfdfd8af-4eff-4643-a806-127e7ecb0a7d")
+	)
+	(wire
+		(pts
+			(xy 154.94 86.36) (xy 154.94 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2c5babe-775e-4442-9dea-d95bcae56841")
+	)
+	(wire
+		(pts
+			(xy 154.94 101.6) (xy 154.94 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4a4b546-6fb8-475a-b9ec-ec1be28eb456")
+	)
+	(wire
+		(pts
+			(xy 154.94 111.76) (xy 147.32 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6f60ec5-3f01-45dc-951c-adc221156a86")
+	)
+	(wire
+		(pts
+			(xy 154.94 105.41) (xy 154.94 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7820634-b6f3-48f0-aead-5b411a6985be")
+	)
+	(wire
+		(pts
+			(xy 154.94 95.25) (xy 154.94 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d851d63d-9cab-4840-a27f-2b0ebe357484")
+	)
+	(wire
+		(pts
+			(xy 127 85.09) (xy 137.16 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8701e6b-43ab-4dcd-996e-9c55825f1218")
+	)
+	(wire
+		(pts
+			(xy 189.23 71.12) (xy 189.23 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9396535-51f4-4ac4-ac6c-8be021edba03")
+	)
+	(wire
+		(pts
+			(xy 147.32 111.76) (xy 147.32 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc12bec1-994a-41d7-b7fc-5afb4b2bb6af")
+	)
+	(wire
+		(pts
+			(xy 147.32 111.76) (xy 139.7 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd08cd30-27f6-4f45-89d0-8fdfb04e38d0")
+	)
+	(wire
+		(pts
+			(xy 127 111.76) (xy 132.08 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de5aea08-ebef-411c-ba3e-ac32ee562049")
+	)
+	(wire
+		(pts
+			(xy 132.08 120.65) (xy 139.7 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df86b446-475a-4cb1-a2a6-b7e12af08b9d")
+	)
+	(wire
+		(pts
+			(xy 189.23 76.2) (xy 189.23 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3622342-b0ec-4718-a82a-ebde47b83c4b")
+	)
+	(wire
+		(pts
+			(xy 132.08 113.03) (xy 132.08 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3781cc0-1700-4858-ba10-9722ab6aafee")
+	)
+	(wire
+		(pts
+			(xy 189.23 68.58) (xy 189.23 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5ab74c2-00cc-4f81-88eb-722e79974c04")
+	)
+	(wire
+		(pts
+			(xy 189.23 63.5) (xy 189.23 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6814db1-65df-4be9-b5e6-a475a9e0c3ec")
+	)
+	(wire
+		(pts
+			(xy 167.64 68.58) (xy 167.64 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6eec2f6-6290-457c-876e-09020a22a9ae")
+	)
+	(wire
+		(pts
+			(xy 147.32 113.03) (xy 147.32 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6f08e28-b9f6-48d2-aebe-d681ba85da75")
+	)
+	(wire
+		(pts
+			(xy 137.16 85.09) (xy 137.16 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e95f8711-bd29-4b32-9b03-5de0827c154f")
+	)
+	(wire
+		(pts
+			(xy 147.32 93.98) (xy 147.32 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea534621-5929-4ddf-8d60-8b94742ba3af")
+	)
+	(wire
+		(pts
+			(xy 152.4 77.47) (xy 144.78 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eafa2edc-d107-4b8f-b960-b12313b978e5")
+	)
+	(wire
+		(pts
+			(xy 127 102.87) (xy 127 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efa28944-040e-4f97-a336-6405d71d0d2a")
+	)
+	(wire
+		(pts
+			(xy 154.94 120.65) (xy 154.94 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efc50d12-507b-46c2-b9ce-2c257b1828df")
+	)
+	(wire
+		(pts
+			(xy 139.7 86.36) (xy 147.32 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5b49a62-b0b2-43a4-9245-66eeae721569")
+	)
+	(wire
+		(pts
+			(xy 173.99 78.74) (xy 172.72 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7000265-f08e-4253-93d3-ef9d701db8f6")
+	)
+	(wire
+		(pts
+			(xy 173.99 66.04) (xy 166.37 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8839d9f-4889-4724-bbbf-5542171fe8ed")
+	)
+	(wire
+		(pts
+			(xy 127 93.98) (xy 139.7 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9804ab3-4a2c-4bec-acb8-e67e42f0339c")
+	)
+	(wire
+		(pts
+			(xy 173.99 68.58) (xy 167.64 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb0410e0-9151-45e0-8b54-4a3446771398")
+	)
+	(wire
+		(pts
+			(xy 173.99 71.12) (xy 168.91 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbf86cee-f614-48e6-8b64-4d61f28a0199")
+	)
+	(wire
+		(pts
+			(xy 162.56 92.71) (xy 162.56 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff044f7a-d2b3-4d8a-a92d-958a15760922")
+	)
+	(wire
+		(pts
+			(xy 157.48 81.28) (xy 156.21 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff057649-165e-47d1-9b93-e228fa170c54")
+	)
+	(hierarchical_label "OUT"
+		(shape bidirectional)
+		(at 120.65 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "84d1d314-baba-4a95-bda1-30e0240fbec5")
+	)
+	(hierarchical_label "IN"
+		(shape bidirectional)
+		(at 196.85 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e3204ccb-ecbc-46c0-9a55-ea8389c09b50")
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 139.7 107.95 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "06c0892b-597a-4b42-9d46-d99a53feda05")
+		(property "Reference" "C1-16"
+			(at 142.494 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10nF"
+			(at 136.906 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 139.7 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 139.7 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a4100962-66aa-4545-8c31-f89e059d3183")
+		)
+		(pin "2"
+			(uuid "8b3f20a7-0031-4e40-9160-439c60d869ef")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-16")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-16")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 154.94 116.84 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1032a388-44b3-4fa6-902a-0406804ae8a4")
+		(property "Reference" "C1-23"
+			(at 152.146 116.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 157.734 116.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 154.94 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 154.94 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ff91cd0f-aa4d-4b60-b526-635ef1a3c40b")
+		)
+		(pin "2"
+			(uuid "4141bf1b-6f70-45b1-90cb-03a7801610d3")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-23")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-23")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 147.32 90.17 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "12f05a12-883f-4a5f-ad7b-563ad68b6e1d")
+		(property "Reference" "C1-10"
+			(at 144.526 90.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10nF"
+			(at 150.114 90.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 147.32 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 147.32 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8904b660-8266-4ef8-bfba-3fc5e32c96f4")
+		)
+		(pin "2"
+			(uuid "dad39636-02e6-4ee8-8c2a-54f1f8a5b6e5")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-10")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-10")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 160.02 63.5 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "169b77fe-d1fb-41d9-a325-eabb4642800f")
+		(property "Reference" "C1-1"
+			(at 160.02 66.04 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10nF"
+			(at 160.02 60.706 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 160.02 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 149.86 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6b6a22ad-68cb-4353-b5f2-296aab193188")
+		)
+		(pin "2"
+			(uuid "6fe53e84-2360-410a-a3fa-eaa2888d60de")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-1")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-1")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 132.08 116.84 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1c4d3709-d5ec-4ada-aa2b-a22f3cadd6c7")
+		(property "Reference" "C1-20"
+			(at 134.62 116.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10nF"
+			(at 129.286 116.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 132.08 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 132.08 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41ec6246-5652-4394-9bdf-2c8649794c99")
+		)
+		(pin "2"
+			(uuid "863372cc-78c2-4bea-8ee4-426a263a78d2")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-20")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-20")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 162.56 72.39 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "275120d1-a8f8-4ffc-b594-89fa283e26d7")
+		(property "Reference" "C1-3"
+			(at 159.766 72.39 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10nF"
+			(at 165.354 72.39 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 162.56 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 162.56 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c2b5d183-f235-4d4c-9983-d37afa233cbf")
+		)
+		(pin "2"
+			(uuid "78ec39ab-5e81-4bfc-a80b-5c38bc66e79a")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-3")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-3")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 162.56 116.84 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2f8f2462-af49-4dc0-a4a3-da98224f4d83")
+		(property "Reference" "C1-24"
+			(at 159.766 116.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470nF"
+			(at 165.354 116.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
+			(at 162.56 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 162.56 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ee5d06af-ca40-4f08-8c79-048cedf863b1")
+		)
+		(pin "2"
+			(uuid "8b189237-6c2a-497a-aedd-1cddccd5280f")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-24")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-24")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 154.94 107.95 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3be29119-06b0-4932-a89e-3bf55456c4c8")
+		(property "Reference" "C1-18"
+			(at 152.146 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 157.734 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 154.94 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 154.94 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82c2a55f-7524-49f7-a88a-a5b0babe0a94")
+		)
+		(pin "2"
+			(uuid "26df3607-40a6-4588-b7b8-ef50ca177cac")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-18")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-18")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 162.56 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3d9a2198-0be8-4a2a-a06f-7787ac3a95ad")
+		(property "Reference" "C1-8"
+			(at 165.1 90.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47nF"
+			(at 159.766 90.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Rect_L13.0mm_W3.0mm_P10.00mm_FKS3_FKP3_MKS4"
+			(at 162.56 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 162.56 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a3383ae-f18f-46b3-b11b-b04afcca4839")
+		)
+		(pin "2"
+			(uuid "7a88b13f-470a-4544-bd1b-61ca8361ad64")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-8")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-8")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 162.56 107.95 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "461d1f81-685f-4b5f-bb0e-8605c6ba4ee9")
+		(property "Reference" "C1-19"
+			(at 159.766 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 165.354 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 162.56 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 162.56 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e4f0510-8d98-4dc9-92a6-f2446d31bae6")
+		)
+		(pin "2"
+			(uuid "6c5b2627-c201-4391-8614-812be0bb43cb")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-19")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-19")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 171.45 106.68 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "46e4bb8d-18fd-4ca3-99e6-ac15d263e5ef")
+		(property "Reference" "TP1-6"
+			(at 172.212 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 168.91 111.2519 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 176.53 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.53 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 171.45 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "75a21d16-f737-49d6-afc4-83b388bfeb1a")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "TP1-6")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "TP3-6")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "TP2-6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 127 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "47622659-167c-4057-9a94-0ecc64967de3")
+		(property "Reference" "TP1-0"
+			(at 127.762 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 129.54 61.4679 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 132.08 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 127 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "aa23dfa3-cdff-434f-b14a-b72395ac22ef")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "TP1-0")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "TP3-0")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "TP2-0")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 162.56 99.06 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4d51701d-f0bc-422b-bdd5-4e3ad3c16c14")
+		(property "Reference" "C1-14"
+			(at 159.766 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 165.354 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 162.56 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 162.56 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "63351e4a-b8d2-41d2-8c9c-f9885ac63ec0")
+		)
+		(pin "2"
+			(uuid "e93d28fb-0bb6-46ce-b328-8b5a4b668fd3")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-14")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-14")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 154.94 90.17 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "50c447c3-3345-4103-a1c2-d7859ceff775")
+		(property "Reference" "C1-11"
+			(at 152.146 90.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10nF"
+			(at 157.734 90.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 154.94 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 154.94 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2d96ff5f-e1d3-48ff-8797-4771e190df53")
+		)
+		(pin "2"
+			(uuid "5fcbab14-fb82-4c34-9e71-d45ff6e3a39c")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-11")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-11")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 160.02 81.28 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5a720de7-8764-4eab-b5d8-5c3543be3ac4")
+		(property "Reference" "C1-4"
+			(at 160.02 78.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47nF"
+			(at 161.036 82.804 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Rect_L13.0mm_W3.0mm_P10.00mm_FKS3_FKP3_MKS4"
+			(at 160.02 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 149.86 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5c21fb7e-6fe0-45f5-8dff-694c0af7013b")
+		)
+		(pin "2"
+			(uuid "c59d2e39-b94c-470f-a4f4-d3df6fb18bd4")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-4")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-4")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 137.16 81.28 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "721e6d8c-f0f0-409a-b84e-4f04fed3bd2e")
+		(property "Reference" "C1-5"
+			(at 134.366 81.28 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 139.954 81.28 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 137.16 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 137.16 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ca5d56d9-3f66-4e7f-b09a-42bc854beae6")
+		)
+		(pin "2"
+			(uuid "e8191428-3b91-4c14-a421-a5439af3a204")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-5")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-5")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 139.7 90.17 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7daf8932-511d-4119-a6a6-b48243a690ce")
+		(property "Reference" "C1-9"
+			(at 136.906 90.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10nF"
+			(at 142.494 90.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 139.7 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 139.7 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3c976a03-e028-4684-b5dd-b5a76c5c9e88")
+		)
+		(pin "2"
+			(uuid "cb0ae725-a7be-4d0c-91e6-ef59279b0c75")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-9")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-9")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 154.94 72.39 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "877a4a55-366a-44b5-bce3-841cf96c9426")
+		(property "Reference" "C1-2"
+			(at 157.734 72.39 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10nF"
+			(at 152.146 72.39 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 154.94 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 154.94 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "29adfcc3-466e-49a9-85d7-59ed92657a1c")
+		)
+		(pin "2"
+			(uuid "4136d62e-5601-4fdf-9feb-5789943074ce")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-2")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-2")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 147.32 99.06 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "879cbcb7-46f6-43d9-bc53-6228a25b0d00")
+		(property "Reference" "C1-12"
+			(at 149.86 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10nF"
+			(at 144.526 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 147.32 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 147.32 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4fd711f1-e694-490f-b333-52c97813b334")
+		)
+		(pin "2"
+			(uuid "71b50ac6-ce43-40d7-9fc1-9b388994467a")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-12")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-12")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 154.94 99.06 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "89f853bf-30bb-4cd5-b7a3-29bca8f29aac")
+		(property "Reference" "C1-13"
+			(at 152.146 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47nF"
+			(at 157.734 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Rect_L13.0mm_W3.0mm_P10.00mm_FKS3_FKP3_MKS4"
+			(at 154.94 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 154.94 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8e04e770-6a62-4a7d-a5c3-cfcb3a8037fc")
+		)
+		(pin "2"
+			(uuid "a10151ac-2767-42e4-9b8a-70f7f4627037")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-13")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-13")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 132.08 107.95 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "98f4de80-a549-4d4c-9785-5a79e336d245")
+		(property "Reference" "C1-15"
+			(at 134.874 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10nF"
+			(at 129.286 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 132.08 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 132.08 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da1de563-1ab1-42ac-9fce-34cceebfd76f")
+		)
+		(pin "2"
+			(uuid "54ec530b-467e-4147-9a4f-210f673069d1")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-15")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-15")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 154.94 68.58 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "99d44b8a-9e9a-4c8c-bc07-3fa945074f8f")
+		(property "Reference" "TP1-2"
+			(at 150.368 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 149.86 66.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 154.94 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 154.94 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "49b8afe5-3e91-4dd6-8692-31d3a1eb4f8d")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "TP1-2")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "TP3-2")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "TP2-2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 168.91 88.9 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a2bceae6-3cbd-463c-953c-e9945cf3841c")
+		(property "Reference" "TP1-4"
+			(at 169.418 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 166.37 93.4719 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 173.99 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 168.91 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ed9ca969-8560-4b52-a40f-1f06bcc9fe96")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "TP1-4")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "TP3-4")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "TP2-4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 139.7 116.84 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a48a6031-3d3b-45d1-802b-cd17b148e1a0")
+		(property "Reference" "C1-21"
+			(at 142.494 116.586 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10nF"
+			(at 136.906 116.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 139.7 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 139.7 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7ddcbbcf-fe10-4d4b-b59a-5599754330d5")
+		)
+		(pin "2"
+			(uuid "d0a458f9-e582-4f13-a941-aa4fcb0ebdab")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-21")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-21")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Socket")
+		(at 162.56 127 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "af71aa40-026a-49b9-9fbb-2cd35f01f865")
+		(property "Reference" "J1"
+			(at 164.084 123.444 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x02_Socket"
+			(at 164.084 125.984 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+			(at 162.56 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 162.56 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4c4c74ad-3a35-4ae8-a8b7-c6a7f31ac1eb")
+		)
+		(pin "2"
+			(uuid "4a88e493-6b94-4f32-ad5d-82e69fade912")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "J1")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "J3")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_DIP_x08")
+		(at 181.61 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aff6d836-63e8-4941-bed0-cd70f9cacd5a")
+		(property "Reference" "SW1"
+			(at 185.42 56.896 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SW_DIP_x08"
+			(at 185.42 59.436 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_DIP_SPSTx08_Slide_9.78x22.5mm_W7.62mm_P2.54mm"
+			(at 181.61 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "8x DIP Switch, Single Pole Single Throw (SPST) switch, small symbol"
+			(at 181.61 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "f6aeabc9-391b-42bb-b916-31ccc2129300")
+		)
+		(pin "15"
+			(uuid "06363b1f-da7f-4561-8919-bbab4d418c9f")
+		)
+		(pin "3"
+			(uuid "400edb6a-6b2c-46cf-ae84-a48c073337d7")
+		)
+		(pin "2"
+			(uuid "d80125f7-ed51-4457-9759-9de25c5e2306")
+		)
+		(pin "14"
+			(uuid "2a73c093-3796-42c0-8a1e-e9b720abb5b1")
+		)
+		(pin "16"
+			(uuid "433917e2-a462-4e8b-b1b0-75e9058f1c21")
+		)
+		(pin "9"
+			(uuid "9f6f94dd-4648-480a-98d4-9c784b58b0b1")
+		)
+		(pin "11"
+			(uuid "d0a938fb-3a6b-41e7-979f-0645dda919f5")
+		)
+		(pin "12"
+			(uuid "fc3febe0-4203-4b99-ad46-24f00c078766")
+		)
+		(pin "8"
+			(uuid "d44036b0-8ebd-43dd-9455-f5d85e6bbba8")
+		)
+		(pin "13"
+			(uuid "8b27fbc5-c267-48ac-8dd4-31d068157289")
+		)
+		(pin "10"
+			(uuid "86e08a50-4379-4be2-9405-f7d5b3470240")
+		)
+		(pin "7"
+			(uuid "60709d64-52ad-418a-a6f9-a0a7a0742791")
+		)
+		(pin "6"
+			(uuid "ab16c6ad-787b-407f-9af0-03c049a39029")
+		)
+		(pin "5"
+			(uuid "233d4f39-e16d-411f-aeb9-8791a3d4c1f3")
+		)
+		(pin "1"
+			(uuid "4090197e-53af-4cb7-b87e-3485a78cf0f8")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "SW1")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "SW3")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 147.32 107.95 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b3dde920-8e6b-45e6-afeb-9fe2fe01820c")
+		(property "Reference" "C1-17"
+			(at 144.526 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 150.114 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 147.32 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 147.32 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ef8a40e-7898-4eef-832b-43d35678babe")
+		)
+		(pin "2"
+			(uuid "f4d2a5ce-714a-4a1b-b936-071ddbfc46d4")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-17")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-17")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 163.83 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "be139507-edeb-4dfb-9a20-e4c9ba2ebbad")
+		(property "Reference" "TP1-1"
+			(at 164.338 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 166.37 61.4679 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 168.91 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 163.83 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "75a207de-72ee-42a1-bbb3-3f3432ecdf4e")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "TP1-1")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "TP3-1")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "TP2-1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 152.4 81.28 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c7b26eac-e145-44aa-8225-f5eee8d10632")
+		(property "Reference" "C1-7"
+			(at 149.606 81.28 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 155.194 81.28 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 152.4 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 152.4 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2eedf259-fafe-4c11-aeb4-046c492de04f")
+		)
+		(pin "2"
+			(uuid "267259ba-5088-4da5-815e-932cf804392b")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-7")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-7")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 147.32 116.84 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c7d0f73c-0fd1-4fa9-ba40-864a5476ef29")
+		(property "Reference" "C1-22"
+			(at 144.526 116.586 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47nF"
+			(at 150.114 116.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Rect_L13.0mm_W3.0mm_P10.00mm_FKS3_FKP3_MKS4"
+			(at 147.32 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 147.32 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2acebc1a-8e30-4d48-b350-7bcb3c9c3d16")
+		)
+		(pin "2"
+			(uuid "d6b783ca-545f-43d0-bbbd-7a1545aae7d8")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-22")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-22")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 144.78 81.28 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c9bd1779-0efb-4766-b9ca-1dc2358d67b2")
+		(property "Reference" "C1-6"
+			(at 141.986 81.28 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 147.574 81.28 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P2.50mm"
+			(at 144.78 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 144.78 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dac35491-5f1b-479d-a888-651b236d6434")
+		)
+		(pin "2"
+			(uuid "0a73a3b9-f67b-4b95-b720-76db520e079d")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "C1-6")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "C3-6")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "C2-6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 170.18 97.79 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ca571e10-6bcc-4034-ba1d-ca898934284f")
+		(property "Reference" "TP1-5"
+			(at 170.942 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 167.64 102.3619 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 175.26 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 170.18 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e2460f8f-a5b8-4f38-b225-4f79a156b07f")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "TP1-5")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "TP3-5")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "TP2-5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 167.64 81.28 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e1af164b-3cd8-4f5e-a851-f60f1c3a7d0e")
+		(property "Reference" "TP1-3"
+			(at 166.624 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 165.1 85.8519 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 172.72 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 167.64 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "213379db-d212-47ce-8dbf-3e9a20fe7dc0")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "TP1-3")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "TP3-3")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "TP2-3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 172.72 115.57 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f3d92ed6-5da1-4e32-a96d-4ad9e1fc690e")
+		(property "Reference" "TP1-7"
+			(at 173.482 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 170.18 120.1419 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 177.8 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 172.72 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6376b156-1a2b-449c-b130-2e8e219fd713")
+		)
+		(instances
+			(project "EET_PSOscillator_Test"
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/403a462b-c7bc-449c-a303-929b914ce9ec"
+					(reference "TP1-7")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/663d830b-9190-4ed4-8133-f8375bfd5f42"
+					(reference "TP3-7")
+					(unit 1)
+				)
+				(path "/57652d66-4cb0-46b6-8c1b-0e42eb572bc3/b66fcaa3-a946-484d-b84d-ebe218f3bae4"
+					(reference "TP2-7")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

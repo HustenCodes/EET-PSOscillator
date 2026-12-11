@@ -28883,6 +28883,18 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "JLCJLCJLCJLC"
+		(at 23.75 112.5 90)
+		(layer "F.SilkS")
+		(uuid "35899bff-c51c-4d45-b9c0-2f1ed844f8cd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.125)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "Speaker\nInput"
 		(at 201.5 76.58 0)
 		(layer "F.SilkS")
@@ -29268,6 +29280,19 @@
 				(bold yes)
 			)
 			(justify right bottom)
+		)
+	)
+	(gr_text "JLC Part ID:"
+		(at 22 112.5 90)
+		(layer "F.SilkS")
+		(uuid "33087d47-5a6f-4ff3-b2d7-97b18f0f2723")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.25)
+				(bold yes)
+			)
+			(justify left bottom)
 		)
 	)
 	(gr_text "1"
@@ -35433,9 +35458,9 @@
 		)
 		(polygon
 			(pts
-				(xy 141.5 129.625) (xy 141.5 97.9595) (xy 149.2095 97.9595) (xy 150.312492 94.378654) (xy 189.5 69.91)
-				(xy 202 93.91) (xy 201.5 118.41) (xy 202.5 180.91) (xy 178.5 181.91) (xy 176.5 172.41) (xy 155 174.41)
-				(xy 150 173.91) (xy 141 171.25)
+				(xy 141.5 129.625) (xy 141.5 97.9595) (xy 133.7905 97.9595) (xy 132.687508 94.378654) (xy 93.5 69.91)
+				(xy 81 93.91) (xy 81.5 118.41) (xy 80.5 180.91) (xy 104.5 181.91) (xy 106.5 172.41) (xy 128 174.41)
+				(xy 133 173.91) (xy 142 171.25)
 			)
 		)
 	)
